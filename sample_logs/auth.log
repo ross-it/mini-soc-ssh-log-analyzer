@@ -1,0 +1,7 @@
+Dec 15 08:10:01 linux-server sshd[1001]: Failed password for admin from 192.168.1.50 port 50122 ssh2
+Dec 15 08:10:05 linux-server sshd[1002]: Failed password for admin from 192.168.1.50 port 50123 ssh2
+Dec 15 08:10:09 linux-server sshd[1003]: Failed password for root from 192.168.1.50 port 50124 ssh2
+Dec 15 08:11:12 linux-server sshd[1004]: Accepted password for user1 from 192.168.1.50 port 50125 ssh2
+Dec 15 09:20:01 linux-server sshd[1005]: Failed password for test from 10.0.0.25 port 50126 ssh2
+Dec 15 09:21:01 linux-server sshd[1006]: Accepted password for user2 from 10.0.0.30 port 50127 ssh2
+Dec 15 09:30:01 linux-server sshd[1007]: Failed password for admin from 10.0.0.25 port 50128 ssh2

@@ -1,0 +1,21 @@
+SOC SSH LOG ANALYSIS REPORT
+===================================
+
+EVENTS:
+FAILED LOGIN | User: admin | IP: 192.168.1.50
+FAILED LOGIN | User: admin | IP: 192.168.1.50
+FAILED LOGIN | User: root | IP: 192.168.1.50
+SUCCESSFUL LOGIN | User: user1 | IP: 192.168.1.50
+FAILED LOGIN | User: test | IP: 10.0.0.25
+SUCCESSFUL LOGIN | User: user2 | IP: 10.0.0.30
+FAILED LOGIN | User: admin | IP: 10.0.0.25
+
+FAILED LOGIN SUMMARY:
+192.168.1.50: 3 failed attempts
+10.0.0.25: 2 failed attempts
+
+POTENTIALLY SUSPICIOUS IPs:
+192.168.1.50: 3 attempts
+
+SUCCESS AFTER FAILED LOGIN:
+192.168.1.50
